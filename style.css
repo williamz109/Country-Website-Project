@@ -1,0 +1,11 @@
+.nav {
+  display: flex;
+  background-color: DodgerBlue;
+}
+
+.nav div {
+  background-color: #f1f1f1;
+  margin: 10px;
+  padding: 20px;
+  font-size: 24px;
+}
