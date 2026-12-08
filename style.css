@@ -4,7 +4,6 @@
   background-color: gray;
   padding: 15px 30px;
 }
-
 .nav div {
   background-color: lightgray;
   font-size: 24px;
@@ -27,4 +26,11 @@ p{
 body {
   background: url("images/BG.png") center / cover no-repeat fixed;
   margin: 0;
+}
+
+h1{
+  background-color: white;
+}
+a{
+  text-decoration: none;
 }
