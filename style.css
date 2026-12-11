@@ -34,3 +34,11 @@ h1{
 a{
   text-decoration: none;
 }
+ol{
+  background-color: white;
+  font-family: Verdana;
+}
+h2{
+  background-color: white;
+  font-family: Verdana;
+}
